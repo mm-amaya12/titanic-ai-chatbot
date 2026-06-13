@@ -1,0 +1,8 @@
+streamlit
+openai
+python-dotenv
+fastapi
+uvicorn
+requests
+chromadb
+pytest
